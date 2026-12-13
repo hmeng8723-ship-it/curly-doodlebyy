@@ -1,0 +1,137 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>优秘云 · 家纺工厂生产管理演示</title><style>
+:root{--bg:#fff;--grey:#F5F5F7;--ink:#1D1D1F;--ink2:#6E6E73;--line:#D2D2D7;--blue:#0071E3;--blue2:#0B3D91;--tint:#E8F1FD;--alert:#D92D20;--ease:cubic-bezier(.28,.11,.32,1);
+--font:-apple-system,BlinkMacSystemFont,"SF Pro Display","PingFang SC","Helvetica Neue","Microsoft YaHei",sans-serif;--grad:linear-gradient(90deg,#0058C7,#0A84FF 55%,#5AC8FA)}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{background:var(--bg);color:var(--ink);font:400 17px/1.65 var(--font);overflow-x:hidden;-webkit-font-smoothing:antialiased}
+a,button{cursor:pointer}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px;border-radius:8px}
+.wrap{width:min(1180px,calc(100% - 48px));margin:0 auto;position:relative;z-index:1}
+
+nav{position:fixed;inset:0 0 auto;z-index:50;background:rgba(255,255,255,.72);backdrop-filter:saturate(180%) blur(20px);-webkit-backdrop-filter:saturate(180%) blur(20px);border-bottom:1px solid rgba(0,0,0,.08)}
+nav::after{content:"";position:absolute;left:0;bottom:-1px;height:2px;width:calc(var(--sp,0)*100%);background:var(--grad)}
+nav .wrap{display:flex;align-items:center;height:52px;gap:26px}
+.logo{font-weight:700;font-size:17px;display:flex;align-items:center;gap:9px}
+.logo .mark{width:28px;height:28px;border-radius:8px;background:linear-gradient(145deg,#0A84FF,#0058C7);display:grid;place-items:center}
+.logo .mark svg{stroke:#fff}
+nav .spacer{flex:1}
+nav a{color:var(--ink);opacity:.72;text-decoration:none;font-size:13px;transition:opacity .2s}
+nav a:hover{opacity:1}
+nav .cta{background:var(--blue);color:#fff;opacity:1;padding:6px 16px;border-radius:980px;font-weight:500;transition:transform .25s var(--ease),background .2s}
+nav .cta:hover{background:#0077ED;transform:scale(1.05)}
+
+/* Hero */
+.hero{display:flex;flex-direction:column;align-items:center;text-align:center;padding:150px 0 90px}
+.hero::before{content:"";position:absolute;z-index:-1;left:50%;top:-80px;width:1100px;height:700px;margin-left:-550px;background:radial-gradient(ellipse at 50% 30%,rgba(10,132,255,.2),rgba(90,200,250,.1) 40%,transparent 70%);animation:float 12s ease-in-out infinite alternate}
+@keyframes float{to{transform:translate(70px,30px) scale(1.12)}}
+.hero>:nth-child(n+2){animation:rise 1.1s var(--ease) both}
+.hero>:nth-child(3){animation-delay:.12s}.hero>:nth-child(4){animation-delay:.26s}.hero>:nth-child(5){animation-delay:.4s}.hero>:nth-child(6){animation-delay:.54s}
+@keyframes rise{from{opacity:0;transform:translateY(34px) scale(.98);filter:blur(10px)}}
+.badge{display:inline-flex;align-items:center;gap:9px;font-size:13px;color:var(--ink2);background:rgba(255,255,255,.7);border:1px solid rgba(0,0,0,.08);border-radius:980px;padding:7px 16px;text-align:left}
+.pulse{flex-shrink:0;width:8px;height:8px;border-radius:50%;background:#34C759;box-shadow:0 0 0 0 rgba(52,199,89,.5);animation:pulse 2s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 10px rgba(52,199,89,0)}}
+h1{font-weight:700;font-size:clamp(38px,7vw,88px);line-height:1.08;letter-spacing:-.03em;margin:28px 0 24px;background:linear-gradient(100deg,#1D1D1F 20%,#0058C7 50%,#0A84FF 65%,#1D1D1F 85%) 0 0/250% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:rise 1.1s .12s var(--ease) both,shine 9s 1.4s ease-in-out infinite alternate}
+@keyframes shine{to{background-position:100% 0}}
+.sub{font-size:19px;color:var(--ink2);max-width:41em}
+.sub b{color:var(--ink);font-weight:600}
+.hero-actions{display:flex;gap:14px;margin-top:36px;flex-wrap:wrap;justify-content:center}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:13px 28px;border-radius:980px;font-weight:500;font-size:17px;text-decoration:none;transition:transform .3s var(--ease),background .2s,box-shadow .3s}
+.btn-primary{background:var(--blue);color:#fff}
+.btn-primary:hover{background:#0077ED;transform:scale(1.04);box-shadow:0 12px 30px rgba(0,113,227,.35)}
+.btn-ghost{color:var(--blue);box-shadow:inset 0 0 0 1.5px var(--blue)}
+.btn-ghost:hover{background:var(--blue);color:#fff;transform:scale(1.04)}
+.hero-stats{display:flex;gap:56px;margin-top:64px;flex-wrap:wrap;justify-content:center}
+.hstat .num{font-weight:700;font-size:44px;line-height:1.1;letter-spacing:-.02em;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hstat .lab{font-size:14px;color:var(--ink2);margin-top:6px}
+/* 章节 */
+section.wrap{display:block;padding:130px 0 40px}
+.rail{text-align:center;max-width:780px;margin:0 auto 72px}
+h2{font-weight:700;font-size:clamp(30px,4.8vw,56px);line-height:1.15;letter-spacing:-.025em}
+.lead{color:var(--ink2);font-size:19px;margin:20px auto 0;max-width:680px}
+.reveal{opacity:0;transform:translateY(44px) scale(.98);filter:blur(8px);transition:opacity 1s var(--ease),transform 1s var(--ease),filter .9s var(--ease);transition-delay:var(--d,0s)}
+.reveal.in{opacity:1;transform:none;filter:none}
+
+.pains{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px}
+.pain,.metric{position:relative;overflow:hidden;background:var(--grey);border-radius:28px;padding:34px 32px;display:flex;flex-direction:column}
+.pain::after,.metric::after{content:"";position:absolute;inset:0;background:radial-gradient(320px circle at var(--mx,50%) var(--my,50%),rgba(10,132,255,.14),transparent 65%);opacity:0;transition:opacity .35s;pointer-events:none}
+.pain:hover::after,.metric:hover::after{opacity:1}
+.hero>:nth-child(7){animation-delay:.68s}.hero>:nth-child(8){animation-delay:.8s}
+.pts{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;width:min(920px,100%);margin-top:56px;text-align:left}
+.pts div{background:rgba(255,255,255,.78);backdrop-filter:blur(12px);border:1px solid rgba(0,0,0,.06);border-radius:22px;padding:20px 22px;transition:transform .4s var(--ease),box-shadow .4s var(--ease)}
+.pts div:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(0,60,140,.12)}
+.pts b{display:block;font-size:17px;margin-bottom:4px}
+.pts span{display:block;font-size:14.5px;color:var(--ink2);line-height:1.55}
+body{overflow-x:clip}header{overflow:clip}.wrap{max-width:1040px}.hero{padding:124px 0 62px}.hero:before{top:-130px}.hero>:nth-child(2){animation:rise 1s var(--ease) both,shine 7s ease-in-out infinite alternate}h1{font-size:clamp(40px,6vw,78px);line-height:1.16;margin:22px 0}.grad,.num{background:var(--grad);background-clip:text;color:transparent}.pts{margin-top:44px;max-width:960px}.pts div{box-shadow:0 10px 36px #124d930a}.pts svg{display:block;color:var(--blue);margin-bottom:14px}.hero-actions{margin-top:28px}.btn{padding:11px 24px}.hero-stats{margin-top:36px}.num{font-weight:700;font-size:40px}.hstat .num{font-size:36px}
+section.wrap{padding:74px 0 44px}.rail{margin-bottom:34px}.tag{font-size:15px;color:var(--blue);font-weight:600;margin-bottom:14px}h2{font-size:clamp(28px,4vw,46px)}.lead{font-size:17px;margin-top:14px}.band{background:var(--grey);padding-bottom:30px}
+button,input{font:inherit;color:inherit;border:0;background:none}button{transition:.25s}button:hover,nav a.on{color:var(--blue)}.box{background:white;border:1px solid #0001;border-radius:28px;box-shadow:0 20px 56px #13386c0d;overflow:hidden}.row,.tabs,.line{display:flex;align-items:center;justify-content:space-between;gap:12px}.row{flex-wrap:wrap}.top{padding:20px 30px;border-bottom:1px solid #0001}.link{color:var(--blue);font-size:15px}.grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}.pad{padding:32px}.soft{background:linear-gradient(135deg,#e5f2ff,#f5faff);border-radius:20px;padding:26px}small,.muted,footer{font-size:14px;color:var(--ink2)}h3{font-size:23px;line-height:1.4}.bar{height:9px;background:#dbe7f5;border-radius:10px;overflow:hidden;margin:7px 0 17px}.bar i{display:block;height:100%;background:var(--grad);border-radius:10px;transition:width .7s;position:relative}.bar i:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,transparent,#fff7,transparent);animation:sweep 3s infinite}@keyframes sweep{from{transform:translateX(-100%)}to{transform:translateX(100%)}}
+.tabs{background:var(--grey);padding:4px;border-radius:30px;font-size:14px;gap:2px}.tabs>*{flex:1;text-align:center;padding:7px 2px;border-radius:30px;white-space:nowrap}.active{background:white;color:var(--blue);box-shadow:0 2px 8px #0001}.form{padding:8px 12px;display:flex;flex-direction:column;gap:16px}.form p{color:var(--ink2);font-size:16px}.field{border:1px solid var(--line);padding:10px 16px;border-radius:14px}.field input{width:40%;font-weight:700;text-align:right;font-size:22px}.form .btn{justify-content:center}.line{padding:14px 0;border-bottom:1px solid #0001;font-size:16px}.line:last-child{border:0}.strip{display:grid;grid-template-columns:repeat(3,1fr);text-align:center;border-top:1px solid #0001;padding:20px 0}.strip b{display:block;font-size:24px}.strip div+div{border-left:1px solid #0001}.warn{color:#b14d00}.form #err{color:var(--alert);font-size:14px}.form #err:empty{display:none}.pop{animation:pop .42s var(--ease)}@keyframes pop{from{opacity:0;transform:translateY(10px)}}
+#ask{background:linear-gradient(130deg,#eef6ff,#fff);border-color:#cfe6ff}.qs{display:flex;gap:8px;flex-wrap:wrap;margin:22px 0}.qs button{color:#005ab8;background:white;border:1px solid #c8def8;border-radius:50px;padding:8px 16px;font-size:15px}.qs button.active{background:var(--blue);color:white}.answer{background:white;border-radius:18px;padding:22px;min-height:150px}.answer b{display:block;margin-bottom:8px}.answer small{display:block;margin-top:12px}details{font-size:15px;margin-top:16px}summary{cursor:pointer;color:var(--blue)}.gain{display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center}.gain .num{font-size:66px;line-height:1.35}input[type=range]{width:100%;accent-color:var(--blue);margin:12px 0 18px;cursor:pointer}footer{text-align:center;padding:32px 16px}#stock .tabs{min-width:180px}.center{text-align:center;margin-top:22px}a{color:var(--blue);text-decoration:none}
+@media(max-width:760px){.wrap{width:calc(100% - 32px)}nav .wrap{gap:12px}nav a:not(.cta){display:none}.logo{font-size:15px}.hero{padding:98px 0 24px}.sub,.lead{font-size:16px}.hero-actions{gap:9px}.btn{font-size:15px;padding:11px 18px}.pts,.grid{grid-template-columns:1fr;gap:12px}.pts{margin-top:30px}.pts div{padding:16px 14px 16px 60px;position:relative;text-align:left}.pts svg{position:absolute;left:17px;top:22px}.pts b{font-size:16px}.hero-stats{gap:20px}.hstat .num{font-size:26px}.hstat .lab{font-size:12px}.pad,.soft,.top{padding:18px}.form{padding:6px 0;gap:12px}.strip b{font-size:19px}.strip small{font-size:12px}section.wrap{padding:52px 0 24px}.rail{margin-bottom:24px}.line{font-size:14px}.qs button{padding:7px 11px;font-size:14px}.answer{padding:16px}.grid>*{min-width:0}.tabs{font-size:13px}h3{font-size:20px}.box{border-radius:21px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style><body>
+<nav><div class="wrap"><div class="logo"><span class="mark"><svg width="21" height="21" fill="none" stroke-width="1.8" viewBox="0 0 24 24"><path d="M2 7l10-5 10 5-10 5zM2 12l10 5 10-5M2 17l10 5 10-5"/></svg></span>优秘云 · 家纺生产</div><span class="spacer"></span><a href="#flow">车间报工</a><a href="#stock">仓库台账</a><a href="#ai">AI 日报</a><a href="#time">省时测算</a><a class="cta" href="#flow">体验一笔订单</a></div></nav>
+<header><div class="hero wrap">
+<span class="badge"><span class="pulse"></span>南通家纺工厂 · 50 人协作演示</span>
+<h1>生产进度看得清<br><span class="grad">每笔工资对得上</span></h1>
+<p class="sub">工人只报一次数量，主任审核后，<b>进度和计件工资一起更新。</b><br>老板每天看一份 AI 日报，就知道哪笔订单要催。</p>
+<div class="hero-actions"><a class="btn btn-primary" href="#flow">试一笔报工　→</a><a class="btn btn-ghost" href="#ai">看老板日报</a></div>
+<div class="pts">
+<div><svg width="30" height="30" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" fill="none"><path d="M3 9V4h5m8 0h5v5M3 15v5h5m8 0h5v-5M1 12h22M8 7v3m4-3v3m4-3v3M8 14v3m4-3v3m4-3v3"/></svg><b>工人少填表</b><span>扫码带出订单、规格和工序，只填完成数量，少抄一遍就少一次出错机会。</span></div>
+<div><svg width="30" height="30" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" fill="none"><path d="M12 2L3 6v6q1 7 9 10 8-3 9-10V6zM8 12l3 3 5-6"/></svg><b>财务好核账</b><span>同一张工票只能结算一次。数量、单价、审核人，每笔都能查。</span></div>
+<div><svg width="30" height="30" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" fill="none"><path d="M10 3Q10 12 1 12Q10 12 10 22Q10 12 19 12Q10 12 10 3M19 1v8m-4-4h8M19 16v6m-3-3h6"/></svg><b>老板少打电话</b><span>AI 汇总还差多少、交期赶不赶得上、该找谁确认，省去逐个问车间。</span></div></div>
+<div class="hero-stats"><div class="hstat"><div class="num" data-n="1">1</div><div class="lab">次报工录入</div></div><div class="hstat"><div class="num" data-n="3">3</div><div class="lab">张表同步更新</div></div><div class="hstat"><div class="num" data-n="1">1</div><div class="lab">份老板日报</div></div></div></div></header>
+<main><div class="band"><section class="wrap" id="flow"><div class="rail reveal"><div class="tag">01　车间 · 模拟扫码后</div><h2>报了多少，能拿多少钱？</h2><p class="lead">用张师傅的工票试一次。先填数量，再切换到主任审核。</p></div>
+<div class="box reveal"><div class="row top"><b>生产计划　NT-1208</b><button class="link" onclick="resetDemo()">↻ 重新演示</button></div><div class="grid pad"><div class="soft"><h3>纯棉被套 · 雾蓝</h3><small>200 × 230 cm　/　计划 1,000 件　/　距交货 2 天</small><div id="bars" style="margin-top:22px"></div><small>张师傅负责最后一道工序。包装完成后，仓库还要实点收货。</small></div><div id="work" class="form" aria-live="polite"></div></div><div class="strip" id="totals"></div></div>
+<div class="center muted">审核后同步更新生产进度表、个人计件表和订单人工成本表。</div></section></div>
+<section id="stock" class="wrap"><div class="rail reveal"><div class="tag">02　仓库 · 收发登记</div><h2>做完的货，点过再入库</h2><p class="lead">车间报完工，仓库核对实物。发货超过库存，系统会拦住。</p></div>
+<div class="box reveal"><div class="top row"><b>成品仓　/　雾蓝被套</b><div class="tabs" id="period"></div></div><div class="strip" id="ledger"></div><div class="grid pad"><div class="soft"><h3>本单收发记录</h3><div id="history"></div></div><div class="form" id="warehouse"></div></div></div><div class="center"><a href="#ai">查看更新后的 AI 日报 ↓</a></div></section>
+<div class="band"><section id="ai" class="wrap"><div class="rail reveal"><div class="tag">03　老板手机 · AI 日报</div><h2>今天哪笔订单最需要盯？</h2><p class="lead">AI 先把生产、仓库和计件表放在一起看。老板只需追问关心的事。</p></div><div class="box pad reveal" id="ask"><div class="row"><h3><span class="grad">✦ AI</span>　今日经营简报</h3><small>模拟回答 · 随操作更新</small></div><div id="report"></div><div class="qs" id="questions"></div><div id="reply" aria-live="polite"></div><details><summary>查看判断依据</summary><div id="source"></div></details></div></section></div>
+<section id="time" class="wrap"><div class="rail reveal"><div class="tag">04　现场试算</div><h2>老板一个月能省多少时间？</h2><p class="lead">拖动下方数字，按厂里每天问进度、查表和整理日报的时间估算。</p></div><div class="box grid pad reveal"><div id="sliders"></div><div class="soft gain"><b>系统与 AI 日报合计每月预计节省</b><div class="num" id="hours"></div><div id="extra"></div><small id="formula"></small></div></div><div class="muted center">示例假设，未计入现场核实和处理异常的时间。实际节省以试点前后记录为准。</div></section></main>
+<footer>江苏优秘云智能科技有限公司　·　交互演示，数据均为模拟，刷新后重置。<br><a href="#">回到顶部 ↑</a></footer>
+<script>
+const $=id=>document.getElementById(id),fmt=n=>n.toLocaleString('zh-CN'),line=(a,b)=>'<div class="line"><span>'+a+'</span><b>'+b+'</b></div>',stat=(a,b)=>'<div><small>'+a+'</small><b>'+b+'</b></div>',tabs=(a,i,fn)=>a.map((v,j)=>'<button class="'+(i===j?'active':'')+'" onclick="'+fn+'('+j+')">'+v+'</button>').join(''),btn=(a,b)=>'<button class="btn btn-primary" onclick="'+b+'">'+a+'</button>',field=(id,n)=>'<label class="row field">数量（件）<input id="'+id+'" type="number" min="1" step="1" value="'+n+'" inputmode="numeric"></label>',error=id=>'<div class="warn" role="alert" id="'+id+'"></div>';
+let stage,q,done,received,sent,period,mode,logs,ask;
+function resetDemo(){stage=0;q=120;done=0;received=600;sent=200;period=mode=ask=0;logs=['出库 200 件','入库 600 件'];render()}
+function render(){
+let packed=700+done;
+$('bars').innerHTML=['裁剪','缝制','包装'].map((v,i)=>{let n=[1000,960,packed][i];return '<div class="row"><b>'+v+'</b><span>'+fmt(n)+' 件　<b>'+n/10+'%</b></span></div><div class="bar"><i style="width:'+n/10+'%"></i></div>'}).join('');
+$('work').innerHTML='<div class="tabs">'+['工人报工','主任审核','财务核对'].map((v,i)=>'<span class="'+(i===stage?'active':'')+'">'+v+'</span>').join('')+'</div><h3>张师傅 · 包装</h3><small>工票 B-018　/　单价 ¥1.50　/　报工前可报 260 件</small>'+[
+field('qty',q)+'<p>试填 300 件，看看系统如何拦截超报。</p>'+btn('提交报工 →','submitWork()'),
+'<div class="pop">'+line('待核准',q+' 件')+line('预计计件', '¥'+q*1.5)+'</div><small>审核通过前，进度和工资保持不变。</small>'+btn('王主任确认通过','approve()')+'<button class="link" onclick="stage=0;render()">退回修改</button>',
+'<div class="pop">'+line(done+' 件 × ¥1.50','¥'+done*1.5)+'<small>王主任已审核 · 计件已登记 · 工票已锁定</small></div><a class="btn btn-primary" href="#stock">仓库接收成品 ↓</a><button class="link" onclick="submitWork()">试试重复报工</button>'
+][stage]+error('err');
+$('totals').innerHTML=stat('包装进度',packed/10+'%')+stat('本票计件','¥'+qMoney())+stat('本单累计计件','¥'+fmt(4950+qMoney()));
+inventory();report()
+}
+function qMoney(){return done*1.5}
+function submitWork(){if(stage!==0)return $('err').textContent='工票 B-018 已登记，不能重复计件。';let v=Number($('qty').value);if(!Number.isInteger(v)||v<1||v>260)return $('err').textContent='只能填 1～260 的整数。缝制完成 960 件，已包装 700 件。';q=v;stage=1;render()}
+function approve(){if(stage!==1)return;done=q;stage=2;render()}
+function changePeriod(i){period=i;inventory()}
+function changeMode(i){mode=i;inventory()}
+function inventory(){
+let waiting=700+done-received,balance=received-sent,max=mode?balance:waiting,prior=[0,3200,38500][period];
+$('period').innerHTML=tabs(['今日','本月','本年'],period,'changePeriod');
+$('ledger').innerHTML=stat('累计入库（件）',fmt(prior+received))+stat('累计出库（件）',fmt(prior+sent))+stat('当前库存（件）',balance);
+$('history').innerHTML=logs.slice(0,4).map((v,i)=>line(v,i?'已登记':'最新')).join('')+'<small>最近 4 笔 · 本单待入库 '+waiting+' 件</small>'+(logs.length>4?'<details><summary>更早的流水</summary>'+logs.slice(4).join('<br>')+'</details>':'');
+$('warehouse').innerHTML='<div class="tabs">'+tabs(['成品入库','发货出库'],mode,'changeMode')+'</div><p>'+(mode?'当前最多可发 '+max+' 件。':'包装完成 '+(700+done)+' 件，待实收 '+max+' 件。')+'</p>'+field('amount',Math.min(max,mode?100:max))+btn(mode?'确认出库':'确认实收入库','postStock()')+error('msg')
+}
+function postStock(){msg.style.color='';let v=Number($('amount').value),max=mode?received-sent:700+done-received;if(!Number.isInteger(v)||v<=0||v>max)return $('msg').textContent=(mode?'库存限制':'待收数量限制')+'，最多 '+max+' 件，请填正整数。';if(mode)sent+=v;else received+=v;logs.unshift((mode?'出库 ':'入库 ')+v+' 件');inventory();$('amount').value='';$('msg').textContent='已登记'+logs[0]+'，日报已更新。';$('msg').style.color='#087853';report()}
+function question(i){ask=i;report()}
+function report(){
+let rest=300-done,need=Math.ceil(rest/2),risk=need>100,stock=received-sent;
+$('report').innerHTML=line('NT-1208 · 雾蓝被套',risk?'<span class="warn">包装进度有风险</span>':'包装进度符合预期')+line('离交货还有 2 天','还差 '+rest+' 件未包装')+line('本单计件合计','¥'+fmt(4950+qMoney()))+line('成品在库',stock+' 件');
+let qs=['交期赶得上吗？','还有多少没发？','工资怎么算的？'];
+$('questions').innerHTML=tabs(qs,ask,'question');
+$('reply').innerHTML='<div class="answer pop"><b>'+['每天至少要包装 '+need+' 件','还有 '+(1000-sent)+' 件没发','张师傅这张工票已计 ¥'+qMoney()][ask]+'</b>'+['最近 7 天平均每天包装 100 件。'+(risk?'照这个速度，两天还会差 '+(rest-200)+' 件。请王主任今天确认能否调人支援包装。':'按近期速度，两天内能完成包装。')+' 另有 40 件尚未缝完，请确认到料时间。发货还需预留验收和物流时间。','订单共 1,000 件，已发 '+sent+' 件。剩下的货里，'+stock+' 件在库、'+(700+done-received)+' 件待入库、'+rest+' 件尚未包装。',done?'工票 B-018 经王主任审核，'+done+' 件 × 1.50 元。加上本单其他已核准计件 4,950 元，合计 '+fmt(4950+qMoney())+' 元。':'工票 B-018 '+(stage===1?'等待王主任审核':'还没提交')+'，尚未计薪。本单已核准的其他计件合计 4,950 元。'][ask]+'<small>依据 · '+['生产计划 / 包装报工记录','成品仓收发流水 / 包装记录','计件明细 / 工票 B-018'][ask]+'</small></div>';
+$('source').innerHTML=line('目标 − 已包装','1,000 − '+(700+done)+' = '+rest+' 件')+line('近 7 天包装量 ÷ 7','700 ÷ 7 = 100 件/天')+line('入库 − 已发',received+' − '+sent+' = '+stock+' 件')+'<a href="#flow">核对工票</a>　<a href="#stock">核对仓库</a>'
+}
+const params=[['原来打电话、查表、汇总',45,120],['有系统后，自己查报表',20,60],['用 AI 后，读日报并核对',5,30],['每月工作天数',26,31]];
+$('sliders').innerHTML=params.map(([a,n,m],i)=>'<label class="row" for="s'+i+'">'+a+'<b id="v'+i+'"></b></label><input type="range" min="'+(i===3?1:0)+'" max="'+m+'" value="'+n+'" id="s'+i+'" oninput="calc()">').join('');
+function calc(){let [a,b,c,d]=params.map((p,i)=>{let v=+$('s'+i).value;$('v'+i).textContent=v+(i===3?' 天':' 分钟');return v}),hours=n=>(n*d/60).toFixed(1)+' 小时';$('hours').textContent=hours(a-c);$('extra').textContent=(b>=c?'其中 AI 比自己查表再省 ':'AI 比自己查表多用 ')+hours(Math.abs(b-c));$('formula').textContent='（'+a+' − '+c+'）分钟 × '+d+' 天 ÷ 60'+(a<c?'，负值代表耗时增加':'')}
+resetDemo();calc();
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.05});document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+document.querySelectorAll('.pts div').forEach(el=>el.onpointermove=e=>{let r=el.getBoundingClientRect();el.style.background='radial-gradient(240px circle at '+(e.clientX-r.left)+'px '+(e.clientY-r.top)+'px,#eaf5ff,#fff)'});
+function scrollUI(){document.documentElement.style.setProperty('--sp',scrollY/(document.documentElement.scrollHeight-innerHeight));document.querySelectorAll('nav a:not(.cta)').forEach(a=>{let r=document.querySelector(a.hash).getBoundingClientRect();a.classList.toggle('on',r.top<innerHeight*.45&&r.bottom>innerHeight*.45)})}
+addEventListener('scroll',scrollUI,{passive:true});scrollUI();
+document.querySelectorAll('[data-n]').forEach(el=>{let t=performance.now();function count(now){let f=Math.min(1,(now-t)/1250);el.textContent=Math.round(f*el.dataset.n);if(f<1)requestAnimationFrame(count)}requestAnimationFrame(count)})
+</script></body></html>
