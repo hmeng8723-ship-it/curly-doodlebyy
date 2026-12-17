@@ -1,0 +1,111 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>优米AI兴趣创造营｜试试孩子能做出的作品</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#101d38;font:16px/1.65 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;--b:#0864ed}button,input{font:inherit}button,a{cursor:pointer;-webkit-tap-highlight-color:transparent}button{border:none;color:inherit;background:none;font-weight:600}a{text-decoration:none;color:var(--b)}header,section,footer{width:min(1040px,90%);margin:auto}header,nav,.row{display:flex;align-items:center;justify-content:space-between}header{height:72px;font-size:18px;font-weight:750}header a{font-size:14px}header span{display:flex;align-items:center;gap:9px}header i{display:grid;place-items:center;width:34px;height:34px;background:linear-gradient(145deg,#57baff,#0054f3);color:white;border-radius:11px;font:900 23px Arial;transform:rotate(-7deg)}
+section{padding:76px 0}#hero{text-align:center;padding:54px 0 68px}h1,h2,h3,p{margin:0}h1,h2{line-height:1.23;letter-spacing:-.04em}h1{font-size:clamp(36px,5.4vw,68px);margin:14px 0 18px}h2{font-size:clamp(30px,4vw,46px);margin:10px 0 28px}em,small{font-style:normal;color:var(--b)}small{font-size:14px;font-weight:700;letter-spacing:.06em}p,summary+div{color:#51617b}nav{padding:5px;border-radius:32px;background:#edf2fa;width:fit-content;margin:30px auto 18px}nav button{padding:9px 25px;border-radius:24px;font-size:15px}nav .on{background:white;box-shadow:0 2px 8px #18358219;color:var(--b)}
+.shell{max-width:850px;margin:auto;box-shadow:0 16px 55px #174ea51a;border:1px solid #e4edfc;border-radius:30px;overflow:hidden}.sky{height:360px;position:relative;overflow:hidden;isolation:isolate;color:white;background:radial-gradient(ellipse at 74% 120%,#83ecff,transparent 59%),linear-gradient(135deg,#1134bf,#1477ff 64%,#36c9ff);touch-action:manipulation}.sky:before{content:"";position:absolute;inset:0;background:radial-gradient(1.3px 1.3px at 20% 40%,#fff,transparent),radial-gradient(2px 2px at 80% 70%,#fff9,transparent);background-size:49px 63px,83px 97px;z-index:-2}.sky:after{content:"";position:absolute;bottom:-255px;width:140%;height:300px;left:-20%;background:linear-gradient(#b3efff,#458cff 22%);box-shadow:0 -5px 40px #b5edff88;border-radius:50%;z-index:-1}
+#bot{position:absolute;right:5%;width:46%;height:96%;top:3%;filter:drop-shadow(0 14px 16px #00298d44)}#intro{position:absolute;left:8%;top:50%;transform:translateY(-50%);text-align:left}#intro b{display:block;font-size:clamp(28px,4vw,46px);line-height:1.3;margin:6px 0}#intro span{font-size:14px}.pill{background:var(--b);border-radius:30px;padding:11px 24px;color:white;display:inline-block;font-size:15px}#start{background:white;color:#075ce3;margin-top:22px;display:block}button:active{transform:scale(.97)}.bar{padding:21px 26px;text-align:left;display:flex;align-items:center;justify-content:space-between;gap:12px;font-size:14px}.bar strong{display:block;font-size:16px}.bar button{background:#edf4ff;color:var(--b);border-radius:12px;white-space:nowrap;padding:10px 14px}.cap{font-size:13px;color:#647590;margin-top:18px}.star{position:absolute;width:68px;height:68px;font-size:47px;line-height:1;padding:0;filter:drop-shadow(0 3px 8px #ffae00)}#hud{padding:14px 18px;font-weight:700}#tool{padding:36px 6%;background:linear-gradient(140deg,#e3f3ff,#f5faff)}#result{overflow-wrap:anywhere;font-size:32px;font-weight:800;color:#15438a;margin:16px auto}input{display:block;border:1px solid #cfdef8;width:min(100%,440px);padding:13px;border-radius:15px;margin:15px auto;color:#12315b}article{background:#f4f8ff}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{background:white;border-radius:22px;padding:28px}.card b{display:block;font-size:21px;margin:12px 0}.card p{font-size:15px}.card i{display:block;color:var(--b);font:700 26px Arial}.split{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:7%}.chat{background:white;border-radius:26px;padding:26px}.chat p{padding:14px 18px;background:#eef3fa;border-radius:18px 18px 18px 3px;margin:8px 0 20px;width:fit-content}.chat p:last-child{background:#0969ee;color:white;margin:8px 0 0 10%}details{border-bottom:1px solid #dee6f4}summary{padding:20px 0;cursor:pointer;font-size:18px;font-weight:bold;list-style:none}summary::-webkit-details-marker{display:none}summary:after{content:'＋';float:right;color:var(--b)}details[open] summary:after{content:'−'}summary small{display:inline-block;width:98px}summary+div{padding:0 0 20px 98px}footer{padding:60px 0;display:flex;justify-content:space-between;align-items:center;gap:24px}footer h2{font-size:28px;margin:0 0 8px}.qr{display:grid;place-items:center;width:128px;aspect-ratio:1;border:2px dashed #b5c9e8;border-radius:20px;color:#687e9d;font-size:13px;flex-shrink:0}[hidden]{display:none!important}
+@media(max-width:700px){header{height:60px;font-size:16px}header i{width:29px;height:29px}section{padding:48px 0}#hero{padding:32px 0 42px}h1{font-size:9vw;margin:12px 0}#hero>p{font-size:14px}nav{margin:22px auto 14px}nav button{padding:8px 19px}.shell{border-radius:22px}.sky{height:265px}#bot{width:55%;right:-5%;top:2%}#intro{left:6%}#intro span{font-size:12px}#intro b{font-size:7vw}.bar{padding:16px;flex-wrap:wrap}.bar button{padding:7px 12px}.grid,.split{grid-template-columns:1fr;gap:14px}.card{padding:22px}.card i{float:right}.card b{margin:0 0 8px}.chat{padding:18px;margin-top:10px}summary{font-size:16px}summary small{width:82px;font-size:13px}summary+div{padding-left:0}footer{flex-direction:column;text-align:center;padding:42px 0}footer h2{font-size:23px}.cap{font-size:12px}}
+@keyframes hoverBot{50%{transform:translateY(-3%) rotate(-3deg)}}
+@keyframes shimmer{50%{opacity:.43;transform:scale(.85)}}
+@keyframes pulseStar{50%{transform:scale(1.12) rotate(9deg)}}
+@keyframes drift{to{background-position:49px 63px,-83px 97px}}
+#bot{animation:hoverBot 3.8s ease-in-out infinite}
+#bot use{animation:glint 2.1s infinite alternate}
+@keyframes glint{to{opacity:.62;filter:drop-shadow(0 0 7px #ffffad)}}
+#bot use:nth-last-child(2){animation-delay:-1s}
+.sky:before{animation:drift 22s linear infinite}
+.star{animation:pulseStar 1.4s infinite;touch-action:manipulation}
+#hud{position:relative;background:#0634a653}
+#hud:after{content:"";display:block;position:absolute;bottom:0;left:0;height:4px;width:var(--left,100%);background:#ffdd60;transition:width .1s linear}
+.fx{position:absolute;pointer-events:none;z-index:3;font:bold 24px Arial;text-shadow:0 2px 8px #074bad}
+#tool{padding:24px 5%}#result{font-size:22px;margin:8px auto;color:#0858cb}
+#tool label{display:block;font-size:14px;margin-top:16px;color:#506586}
+#tasks{margin:7px auto;padding:10px}
+#ring{width:min(290px,92%);aspect-ratio:1;margin:21px auto 12px;position:relative;border-radius:50%;background:#fff;box-shadow:0 8px 28px #195edb30,0 0 0 2px #c5e5ff;padding:7px}
+#disc{display:block;width:100%;height:100%}
+#ring:after{content:'';position:absolute;top:-10px;left:50%;transform:translateX(-50%);width:31px;height:38px;clip-path:polygon(0 0,100% 0,50% 100%);background:linear-gradient(90deg,#ffbd32 50%,#ff912a 50%);border-radius:9px}
+#spin{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);border-radius:50%;background:white;color:#095bd6;width:24%;aspect-ratio:1;box-shadow:0 3px 10px #063f9140;font-size:16px}
+#draw{min-width:165px}button:disabled{cursor:default;opacity:.75}
+@media(prefers-reduced-motion:reduce){#bot,#bot use,.sky:before,.star{animation:none}}</style>
+<header><span><i>U</i>优米AI兴趣创造营</span><a href="#weeks">课程安排 ↓</a></header>
+<section id="hero"><small>10–14 岁青少年 · 线下 AI 启蒙课</small><h1>孩子的奇思妙想，<br><em>做成能玩的作品。</em></h1><p>每周 90 分钟，共 8 周。<br>从说清想法，到亲手测试、修改，分享给家人。</p>
+<nav><button id="games" class="on">玩一局小游戏</button><button id="tools">试试实用工具</button></nav>
+<div class="shell"><div id="game"><div class="sky" id="sky">
+<svg id="bot" viewBox="0 0 320 310" aria-hidden="true">
+<defs><linearGradient id="w" x2=".55" y2="1"><stop stop-color="white"/><stop offset=".56" stop-color="#ecf8ff"/><stop offset="1" stop-color="#85b6fe"/></linearGradient><linearGradient id="d" x2=".3" y2="1"><stop stop-color="#2c66b7"/><stop offset="1" stop-color="#071741"/></linearGradient><path id="s" d="M0-30 9-10 32-8 15 7 20 30 0 18-20 30-15 7-32-8-9-10Z" fill="#ffdc46" stroke="#fff3a7" stroke-width="4" stroke-linejoin="round"/></defs>
+<circle cx="164" cy="157" r="128" fill="#fff" opacity=".09"/><ellipse cx="160" cy="160" rx="165" ry="65" transform="rotate(-31 160 160)" stroke="#fff" stroke-opacity=".5" fill="none"/>
+<g transform="rotate(10 160 155)" fill="url(#w)"><rect x="151" y="30" width="9" height="52" rx="5"/><circle cx="155" cy="34" r="13" fill="#ffda40"/><rect x="110" y="222" width="34" height="58" rx="17" transform="rotate(20 126 230)"/><rect x="176" y="222" width="34" height="58" rx="17" transform="rotate(-18 190 230)"/><rect x="104" y="157" width="112" height="94" rx="45"/><rect x="63" y="160" width="33" height="76" rx="17" transform="rotate(-46 79 198)"/><rect x="227" y="130" width="34" height="86" rx="17" transform="rotate(35 244 172)"/><rect x="61" y="59" width="195" height="130" rx="59"/><rect x="77" y="79" width="161" height="94" rx="45" fill="url(#d)"/><path d="M108 126q10-28 21 0m50 0q10-28 21 0" stroke="#6cfaff" stroke-width="9" fill="none" stroke-linecap="round"/><path d="M144 140q11 13 22 0" stroke="#fff" stroke-width="5" fill="none" stroke-linecap="round"/><text x="145" y="229" fill="#1265ec" font-family="Arial" font-size="34" font-weight="900">U</text></g>
+<use href="#s" transform="translate(45 180) rotate(-18)"/><use href="#s" transform="translate(260 48) scale(.55)"/><use href="#s" transform="translate(263 243) rotate(20) scale(.7)"/></svg>
+<div id="intro"><span>✦　优米号 · 01</span><b id="title">星星收集站</b><span id="hint">15 秒内，点星星得分</span><button class="pill" id="start">开始挑战　▶</button></div>
+<div id="hud" hidden><div class="row"><span id="time"></span><span id="score"></span></div></div><button class="star" id="star" hidden aria-label="收集星星">⭐</button></div>
+<div class="bar"><div><strong>换条规则，再玩一次</strong><p id="rule">每颗星星加 1 分。改成 2 分会怎样？</p></div><button id="change">改成每颗 2 分</button></div></div>
+<div id="tool" hidden><small>家庭小助手 · 02</small><h3>今晚我来帮什么忙？</h3><div id="ring"><canvas id="disc" width="900" height="900"></canvas><button id="spin">转动</button></div><div id="result" aria-live="polite">🎲 家务抽签</div><button class="pill" id="draw">转动幸运盘</button><label for="tasks">试着换成自家的任务，用逗号分开</label><input id="tasks" maxlength="120" value="收拾餐桌，给花浇水，整理书架，摆碗筷"><p class="cap">孩子要想清楚，清单为空时怎么提醒？</p></div></div>
+<div class="cap">以上为课程示例，方便家长体验。孩子可以自己设计主题与规则。</div></section>
+<article><section><small>孩子能学到什么</small><h2>一次创作，练习三种能力</h2><div class="grid">
+<div class="card"><i>01</i><b>把想法说清楚</b><p>比较两次 AI 回答，找出影响结果的关键词。学会描述目标、使用对象和限制条件。</p></div>
+<div class="card"><i>02</i><b>把任务拆成小步骤</b><p>观察老师用 Codex 辅助编程。孩子先画出玩法，再逐步加入计时、得分和重玩功能。</p></div>
+<div class="card"><i>03</i><b>自己判断对不对</b><p>请同学试玩。时间到了还能加分吗？重开后分数清零了吗？找出问题，再请 AI 协助修改。</p></div></div></section></article>
+<section id="weeks"><small>8 周课程计划</small><h2>从认识 AI 到作品分享会</h2><p>每班 15–30 人，每周一次。90 分钟里安排讲解、跟做、课间休息、独立创作和同伴试玩。</p>
+<details open><summary><small>第 1–2 周</small>认识 AI，设计原创角色</summary><div>用生活中的例子认识 AI 如何根据已有信息生成回答，找一找它可能说错的地方。为自己的角色写两版提示词，对比外观变化，解释为什么选这一版。</div></details>
+<details><summary><small>第 3–4 周</small>为家人做一个小工具</summary><div>从家务抽签、专注计时等生活场景选题。孩子描述按钮和操作步骤，在老师引导下制作原型，请同伴试用，修复一个问题。</div></details>
+<details><summary><small>第 5–6 周</small>让自己的游戏跑起来</summary><div>给角色定一个目标，写下操作和得分规则。零基础可以从课堂模板起步，完成较快的孩子可以挑战连击奖励或难度变化。</div></details>
+<details><summary><small>第 7–8 周</small>打磨作品，讲给别人听</summary><div>调整画面和触屏操作，邀请同学找问题。分享会上展示作品和修改记录，讲清自己的决定和 AI 的帮助。作品经审核和授权后可按需分享给家人。</div></details></section>
+<article><section class="split"><div><small>课堂上的提示词练习</small><h2>把“好玩一点”<br>变成能验证的规则</h2><p>家长可以和孩子一起试试。连续点中三颗星，应该得到几分？如果结果不一样，下一步该检查哪里？</p></div><div class="chat"><small>第一次尝试</small><p>让我的星星游戏更好玩。</p><small>补上规则以后</small><p>每颗星加 2 分，点中第 3 颗时额外奖励 5 分。请显示奖励提示，重新开始时把分数和星星数量清零。</p></div></section></article>
+<section style="padding-bottom:38px;border-bottom:1px solid #e3eafa"><small>家长关心的问题</small><h2>孩子在创作中做了什么？</h2>
+<details open><summary>AI 写了代码，孩子学到了什么？</summary><div>孩子负责确定目标、设计规则、检查结果。您可以请孩子展示修改前后的两个版本，讲讲哪一步是自己想的，哪一步请 AI 帮了忙。</div></details>
+<details><summary>没有学过编程，能跟上吗？</summary><div>课程从自然语言和生活例子开始。基础任务提供示范和模板，先把一个功能做出来，再按自己的进度增加挑战。</div></details>
+<details><summary>怎么引导孩子安全使用 AI？</summary><div>课堂练习使用昵称和虚构资料，不输入住址、电话和真实学校班级。遇到不确定的说法，先查证、再采用。公开分享前先和老师、家长确认。</div></details></section>
+<footer><div><h2>优米AI兴趣创造营</h2><p>10–14 岁　·　线下小组创作　·　8 周</p></div><div class="qr">二维码预留位</div></footer>
+<script>
+const el=id=>document.getElementById(id);let pts=1,total=0,end=0,timer;
+function finish(done){clearInterval(timer);end=0;for(const k of ['star','hud'])el(k).hidden=true;for(const k of ['bot','intro'])el(k).hidden=false;el('change').disabled=false;if(done){burst(el("sky").clientWidth*.7,el("sky").clientHeight*.48,"✦");el('title').textContent=total+' 分';el('hint').textContent='收集了 '+total/pts+' 颗星星';el('start').textContent='再玩一次　▶'}}
+function move(){let s=el('sky');el('star').style.left=Math.random()*(s.clientWidth-68)+'px';el('star').style.top=50+Math.random()*(s.clientHeight-118)+'px'}
+function tick(){el("hud").style.setProperty("--left",Math.max(0,(end-Date.now())/150)+"%");let left=Math.ceil((end-Date.now())/1000);if(left<=0)return finish(true);el('time').textContent=left+' 秒';el('score').textContent=total+' 分'}
+el('start').onclick=()=>{total=0;end=Date.now()+15000;el('change').disabled=true;el('bot').hidden=el('intro').hidden=true;el('hud').hidden=el('star').hidden=false;move();tick();timer=setInterval(tick,100)}
+el('star').onclick=()=>{if(Date.now()<end){burst(el("star").offsetLeft+34,el("star").offsetTop+34,"+"+pts);total+=pts;move();tick()}}
+el('change').onclick=()=>{pts=3-pts;el('change').textContent='改成每颗 '+(3-pts)+' 分';el('rule').textContent='每颗星星加 '+pts+' 分。点三颗试试！'}
+for(const k of ['games','tools'])el(k).onclick=()=>{finish(false);let g=k==='games';el('game').hidden=!g;el('tool').hidden=g;el('games').classList.toggle('on',g);el('tools').classList.toggle('on',!g)}
+const reduced=matchMedia('(prefers-reduced-motion:reduce)');
+function burst(x,y,label){
+ if(reduced.matches)return;
+ for(let i=0;i<=12;i++){
+  const p=document.createElement('span'),a=i*Math.PI/6,r=32+Math.random()*44;
+  p.className='fx';p.textContent=i?'✦':label;
+  p.style.left=x+'px';p.style.top=y+'px';
+  if(i){p.style.fontSize=(8+Math.random()*13)+'px';p.style.color=['#fff','#ffdd48','#8affff'][i%3]}
+  el('sky').append(p);
+  p.animate([{transform:'translate(-50%,-50%) scale(.6)'},{opacity:1,offset:.35},{transform:'translate(-50%,-50%) translate('+(i?r*Math.cos(a):0)+'px,'+(i?r*Math.sin(a):-48)+'px) scale('+(i?.5:1.4)+')',opacity:0}],{duration:i?480:640,easing:'ease-out'}).onfinish=()=>p.remove()
+ }
+}
+const disc=el('disc'),ctx=disc.getContext('2d'),tau=Math.PI*2;
+let items=[],rotation=0,busy=false;
+function paint(){
+ items=el('tasks').value.split(/[,，、]/).map(x=>x.trim()).filter(Boolean);
+ rotation=0;disc.style.transform='';el('result').textContent=items.length?'今天会抽到什么？':'先写一个任务吧';
+ const n=items.length;
+ ctx.clearRect(0,0,900,900);ctx.save();ctx.translate(450,450);
+ if(!n){ctx.fillStyle='#e6f1ff';ctx.beginPath();ctx.arc(0,0,449,0,tau);ctx.fill()}
+ for(let i=0;i<n;i++){
+  const step=tau/n;
+  ctx.save();ctx.rotate(i*step-Math.PI/2);ctx.beginPath();ctx.moveTo(0,0);ctx.arc(0,0,448,-step/2,step/2);ctx.closePath();
+  ctx.fillStyle=['#1265ed','#98e8f6','#634cda','#ffdb79','#2863bf','#bce9cb'][i%6];ctx.fill();ctx.strokeStyle='#fff';ctx.lineWidth=5;ctx.stroke();
+  ctx.translate(278,0);ctx.rotate(Math.PI/2+(i>n/4&&i<3*n/4?Math.PI:0));
+  ctx.textAlign='center';ctx.textBaseline='middle';ctx.fillStyle=i%2?'#13366b':'white';
+  ctx.font='bold '+Math.min(52,Math.max(30,260/n))+'px Microsoft YaHei,sans-serif';
+  const chars=Array.from(items[i]);ctx.fillText(n>12?String(i+1):chars.slice(0,6).join('')+(chars.length>6?'…':''),0,0,Math.min(310,1350/n));ctx.restore()
+ }
+ ctx.restore();disc.setAttribute('aria-label',items.join('、'))
+}
+el('tasks').oninput=paint;paint();
+async function draw(){
+ if(busy||!items.length)return;
+ busy=true;el('tasks').disabled=el('draw').disabled=el('spin').disabled=true;
+ const i=Math.floor(Math.random()*items.length),angle=-360*i/items.length;
+ const next=rotation+1440+((angle-rotation)%360+360)%360;
+ el('result').textContent='抽取中…';
+ const turn=disc.animate([{transform:'rotate('+rotation+'deg)'},{transform:'rotate('+next+'deg)'}],{duration:reduced.matches?1:3200,easing:'cubic-bezier(.14,.66,.13,1)'});
+ await turn.finished;rotation=next%360;disc.style.transform='rotate('+rotation+'deg)';
+ el('result').textContent=(items.length>12?(i+1)+' · ':'')+items[i];el('draw').textContent='再转一次';
+ busy=false;el('tasks').disabled=el('draw').disabled=el('spin').disabled=false
+}
+el('spin').onclick=el('draw').onclick=draw;</script></html>
